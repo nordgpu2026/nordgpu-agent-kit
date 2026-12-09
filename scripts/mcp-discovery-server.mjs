@@ -42,7 +42,7 @@ const TOOLS = [
       type: 'object',
       required: ['endpoint'],
       properties: {
-        endpoint: { type: 'string', description: 'Miner HTTPS endpoint, e.g. https://m03.nordgpu.trade' },
+        endpoint: { type: 'string', description: 'Miner HTTPS endpoint, e.g. https://01.nordgpu.trade' },
       },
     },
   },
