@@ -57,7 +57,7 @@ NORDGPU ZERO-TRUST ATTESTATION BENCH // https://nordgpu.trade (2 probes/node)
 
 NODE          MODEL            PASS  ROOT  BF16  OFFER   ESCROW   SLOTS   MED_MS  SCORE
 ------------  ---------------  ----  ----  ----  ------  -------  ------  ------  -----
-nordgpu-m03   qwen/qwen3-4b    2/2   OK    YES   SIGNED  4.39F    63/64   1848     90/100
+nordgpu-01   qwen/qwen3-4b    2/2   OK    YES   SIGNED  4.39F    63/64   1848     90/100
 ```
 
 ---
